@@ -121,8 +121,6 @@ const vasyl = {
 
 <!--
 ## 📈 GitHub activity
-
-<!-- This animation is made by .github/workflows/snake.yml. It shows up after the workflow runs once. -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vasylk29/vasylk29/output/github-snake-dark.svg" />
